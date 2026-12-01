@@ -7,6 +7,7 @@
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #34 | **[First night on the train](episodes/2026-11-30-platz-43.md)** | ▶ video |
 | #33 | **[Tomorrow, 22:15, platform 1](episodes/2026-11-28-sitz-43.md)** | ▶ video |
 | #32 | **[Karlsruhe harbour, 11:15 pm](episodes/2026-11-27-hafen-karlsruhe.md)** | ▶ video |
 | #31 | **[Henry signed on](episodes/2026-11-26-an-deck.md)** | ▶ video |
