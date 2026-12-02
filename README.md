@@ -7,6 +7,7 @@
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #35 | **[Day one on the train: before we even leave the platform, we drive out the track ghosts](episodes/2026-12-01-chronicles-35.md)** | ▶ video |
 | #34 | **[First night on the train](episodes/2026-11-30-platz-43.md)** | ▶ video |
 | #33 | **[Tomorrow, 22:15, platform 1](episodes/2026-11-28-sitz-43.md)** | ▶ video |
 | #32 | **[Karlsruhe harbour, 11:15 pm](episodes/2026-11-27-hafen-karlsruhe.md)** | ▶ video |
