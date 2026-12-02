@@ -42,5 +42,11 @@
 |  | **[Monday, 4:20 pm. New witnesses](episodes/2026-10-26-zeugen-auf-der-weide.md)** | ▶ video |
 |  | **[Saturday. Sir Henry is not back yet](episodes/2026-10-24-nebel-am-fluss.md)** | picture |
 
+## ⚙️ How it works · So funktioniert's
+
+Each episode is one folder: text in English and German, a picture, often a short video. Once a day a run numbers new episodes, puts the newest on top and builds this page, `episodes/`, the website and the RSS feed. A check blocks addresses, phone numbers, emails and private names before every push.
+
+*DE:* Jede Folge ist ein Ordner mit Text (EN und DE), Bild und oft einem kurzen Video. Einmal am Tag nummeriert ein Lauf neue Folgen, setzt die neueste nach oben und baut diese Seite, `episodes/`, die Website und den RSS-Feed. Vor jedem Push sperrt eine Prüfung Adressen, Telefonnummern, Mails und private Namen.
+
 ---
 Texts CC BY 4.0 · [LICENSE](LICENSE.md) · The Gossip of K'Town
