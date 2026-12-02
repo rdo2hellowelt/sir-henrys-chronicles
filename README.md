@@ -2,8 +2,13 @@
 
 **🌐 [Read it as a website · Als Website lesen](https://rdo2hellowelt.github.io/sir-henrys-chronicles/)** · [The Gossip](https://rdo2hellowelt.github.io/the-gossip/) · [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/)
 
-**EN:** A pug on the road, and everybody in K'Town has seen him. A new episode Monday to Saturday at 4:20 pm, newest on top.
-**DE:** Ein Mops auf der Walz, und ganz K'Town hat ihn gesehen. Montag bis Samstag um 16:20 eine neue Folge, die neueste oben.
+## 🐾 About · Worum es geht
+
+A pug on the road, and everybody in K'Town has seen him. A new episode Monday to Saturday at 16:20, newest on top.
+
+*DE:* Ein Mops auf der Walz, und ganz K'Town hat ihn gesehen. Montag bis Samstag um 16:20 eine neue Folge, die neueste oben.
+
+## 📜 Episodes · Folgen
 
 | | Episode | |
 | :-- | :-- | :-- |
@@ -44,9 +49,16 @@
 
 ## ⚙️ How it works · So funktioniert's
 
-Each episode is one folder: text in English and German, a picture, often a short video. Once a day a run numbers new episodes, puts the newest on top and builds this page, `episodes/`, the website and the RSS feed. A check blocks addresses, phone numbers, emails and private names before every push.
+Each episode is one folder: text in English and German, a picture, often a short video. Once a day a run numbers new episodes, puts the newest on top and builds this page, the episode files, the website and the RSS feed from the same files. A check blocks addresses, phone numbers, emails and private names before every push.
 
-*DE:* Jede Folge ist ein Ordner mit Text (EN und DE), Bild und oft einem kurzen Video. Einmal am Tag nummeriert ein Lauf neue Folgen, setzt die neueste nach oben und baut diese Seite, `episodes/`, die Website und den RSS-Feed. Vor jedem Push sperrt eine Prüfung Adressen, Telefonnummern, Mails und private Namen.
+*DE:* Jede Folge ist ein Ordner mit Text (EN und DE), Bild und oft einem kurzen Video. Einmal am Tag nummeriert ein Lauf neue Folgen, setzt die neueste nach oben und baut diese Seite, die Folgen-Dateien, die Website und den RSS-Feed aus denselben Dateien. Vor jedem Push sperrt eine Prüfung Adressen, Telefonnummern, Mails und private Namen.
 
----
-Texts CC BY 4.0 · [LICENSE](LICENSE.md) · The Gossip of K'Town
+## ⚖️ Fine print · Kleingedrucktes
+
+Fictional characters from [The Gossip of K'Town](https://www.tiktok.com/@thegossipofktown). German suburb. American radio.
+
+Texts: [CC BY 4.0](https://github.com/rdo2hellowelt/sir-henrys-chronicles/blob/main/LICENSE.md) · [RSS feed](https://rdo2hellowelt.github.io/sir-henrys-chronicles/feed.xml) · [Source on GitHub](https://github.com/rdo2hellowelt/sir-henrys-chronicles)
+
+## 🍎🍐 Also from K'Town · Auch aus K'Town
+
+[The Gossip](https://rdo2hellowelt.github.io/the-gossip/) · [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/)
