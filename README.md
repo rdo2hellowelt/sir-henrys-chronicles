@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #38 | **[Baden-Baden. Three ladies in fur coats on the platform, one with a tiny dog in her handbag](episodes/2026-12-04-chronicles-38.md)** | ▶ video |
 | #37 | **[Day two. The girls tried the remote again, this time on the four men from 24b](episodes/2026-12-03-chronicles-37.md)** | ▶ video |
 | #36 | **[Two girls got on with keys on shoelaces around their necks](episodes/2026-12-02-chronicles-36.md)** | ▶ video |
 | #35 | **[Day one on the train: before we even leave the platform, we drive out the track ghosts](episodes/2026-12-01-chronicles-35.md)** | ▶ video |
