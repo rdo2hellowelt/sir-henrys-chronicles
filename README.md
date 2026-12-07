@@ -53,6 +53,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **Henry Cleans the Old Painting** · Henry dreams something is hiding under the varnish.
+- **The Shepherd's Smallest Dog** · Henry dreams the flock has its own ideas.
+- **The Snowplough Before Dawn** · Henry dreams he clears a road nobody has used yet.
+- **The Goalkeeper at Dusk** · Henry dreams the game ended an hour ago.
+- **The Lost Property Office** · Henry dreams that everything lost ends up on his shelf.
 - **A Very Slow Balloon** · Henry dreams the ground is in no hurry either.
 - **Lifeguard at the Empty Pool** · Henry dreams the water is not coming back until spring.
 - **Henry Minds the Beehives** · Henry dreams the hum has changed key.
