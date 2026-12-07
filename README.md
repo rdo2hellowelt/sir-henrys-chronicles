@@ -53,6 +53,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **A Very Slow Balloon** · Henry dreams the ground is in no hurry either.
+- **Lifeguard at the Empty Pool** · Henry dreams the water is not coming back until spring.
+- **Henry Minds the Beehives** · Henry dreams the hum has changed key.
+- **The Weather Station on the Hill** · Henry dreams the needle has made up its mind.
+- **Henry Repairs the Cuckoo Clock** · Henry dreams the little door will not open.
 - **The Chimney Sweep's Apprentice** · Henry dreams of a very tall roof.
 - **The Radio at the End of the Street** · Henry dreams of a station nobody owns.
 - **Rain on the Garden Gnome** · Henry dreams of a long wet Sunday.
