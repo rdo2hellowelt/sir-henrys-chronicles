@@ -51,6 +51,16 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 |  | **[Monday, 4:20 pm. New witnesses](episodes/2026-10-26-zeugen-auf-der-weide.md)** | ▶ video |
 |  | **[Saturday. Sir Henry is not back yet](episodes/2026-10-24-nebel-am-fluss.md)** | picture |
 
+## 🔜 Coming up · Demnächst
+
+- **The Chimney Sweep's Apprentice** · Henry dreams of a very tall roof.
+- **The Radio at the End of the Street** · Henry dreams of a station nobody owns.
+- **Rain on the Garden Gnome** · Henry dreams of a long wet Sunday.
+- **Henry Learns the Accordion** · Henry dreams of a very small concert.
+- **The Last Bus to Nowhere in Particular** · Henry dreams of a bus with no map.
+- **Night Shift at the Bakery** · Henry dreams the ovens are warm.
+- **The Lighthouse Keeper's Pug** · Henry dreams he keeps the light.
+
 ## ⚖️ Fine print · Kleingedrucktes
 
 Fictional characters from [The Gossip of K'Town](https://www.tiktok.com/@thegossipofktown). German suburb. American radio.
