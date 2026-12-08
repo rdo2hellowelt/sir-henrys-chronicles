@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #40 | **[An old leather book without a cover lies open on the seat across from Henry, a ribbon bookmark on page one](episodes/2026-12-07-chronicles-40.md)** | ▶ video |
 | #39 | **[Back on seat 42 there's a paper bag](episodes/2026-12-05-chronicles-39.md)** | ▶ video |
 | #38 | **[Baden-Baden. Three ladies in fur coats on the platform, one with a tiny dog in her handbag](episodes/2026-12-04-chronicles-38.md)** | ▶ video |
 | #37 | **[Day two. The girls tried the remote again, this time on the four men from 24b](episodes/2026-12-03-chronicles-37.md)** | ▶ video |
@@ -53,6 +54,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Prompter at the Puppet Theatre** · Henry dreams the king bows the wrong way.
+- **The Stork Counter** · Henry dreams the storks are late, or very early.
+- **Captain of the Smallest Tugboat** · Henry dreams he steers something a hundred times his size.
+- **The Allotment Hedge Inspector** · Henry dreams every hedge is perfect except one.
+- **The Ice Rink After Midnight** · Henry dreams of a clean sheet of ice and one line he will not erase.
 - **Henry Cleans the Old Painting** · Henry dreams something is hiding under the varnish.
 - **The Shepherd's Smallest Dog** · Henry dreams the flock has its own ideas.
 - **The Snowplough Before Dawn** · Henry dreams he clears a road nobody has used yet.
