@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #41 | **[Seat 43 was empty for seven days](episodes/2026-12-08-chronicles-41.md)** | ▶ video |
 | #40 | **[An old leather book without a cover lies open on the seat across from Henry, a ribbon bookmark on page one](episodes/2026-12-07-chronicles-40.md)** | ▶ video |
 | #39 | **[Back on seat 42 there's a paper bag](episodes/2026-12-05-chronicles-39.md)** | ▶ video |
 | #38 | **[Baden-Baden. Three ladies in fur coats on the platform, one with a tiny dog in her handbag](episodes/2026-12-04-chronicles-38.md)** | ▶ video |
@@ -54,6 +55,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **Henry Blows the Smallest Glass** · Henry dreams of a glass too small to hold anything.
+- **The Window Dresser After Closing** · Henry dreams the mannequins have opinions about the scarf.
+- **The Night Porter at the Small Hotel** · Henry dreams that one key is never on its hook.
+- **The Ice Cream Van in January** · Henry dreams of a customer in a very thick scarf.
+- **The Referee at the Snail Race** · Henry dreams the finish line is a very long way off.
 - **The Prompter at the Puppet Theatre** · Henry dreams the king bows the wrong way.
 - **The Stork Counter** · Henry dreams the storks are late, or very early.
 - **Captain of the Smallest Tugboat** · Henry dreams he steers something a hundred times his size.
