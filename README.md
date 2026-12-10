@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #42 | **[At Appenweier the tracks split: left to Strasbourg, right into the Black Forest](episodes/2026-12-09-chronicles-42.md)** | ▶ video |
 | #41 | **[Seat 43 was empty for seven days](episodes/2026-12-08-chronicles-41.md)** | ▶ video |
 | #40 | **[An old leather book without a cover lies open on the seat across from Henry, a ribbon bookmark on page one](episodes/2026-12-07-chronicles-40.md)** | ▶ video |
 | #39 | **[Back on seat 42 there's a paper bag](episodes/2026-12-05-chronicles-39.md)** | ▶ video |
@@ -55,6 +56,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Kite Flyer on a Windless Day** · Henry dreams he runs until the string goes taut.
+- **The Cobbler's Last Customer** · Henry dreams a pair of shoes is waiting for its owner to grow into them.
+- **Packing Up the Smallest Circus** · Henry dreams the show is over, but one thing is still swinging.
+- **Henry Carries the Piano Upstairs** · Henry dreams every stair has its own note.
+- **The Ski Lift Operator in July** · Henry dreams the empty chairs keep coming anyway.
 - **Henry Blows the Smallest Glass** · Henry dreams of a glass too small to hold anything.
 - **The Window Dresser After Closing** · Henry dreams the mannequins have opinions about the scarf.
 - **The Night Porter at the Small Hotel** · Henry dreams that one key is never on its hook.
