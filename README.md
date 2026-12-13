@@ -59,6 +59,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Chess Champion of the Park Bench** · Henry dreams his opponent moves only when he blinks.
+- **The Telescope Keeper of the Village Observatory** · Henry dreams one star keeps drifting toward the lens.
+- **The Sandcastle Architect at Low Tide** · Henry dreams the sea reads his plans before he does.
+- **The Bell Ringer's Day Off** · Henry dreams the tower strikes noon without him.
+- **The Mushroom Forager at Dawn** · Henry dreams the forest floor is counting its mushrooms too.
 - **Henry in the Darkroom** · Henry dreams a picture appears that nobody took.
 - **Night Round at the Small Zoo** · Henry dreams every animal is asleep except the one he cannot find.
 - **The Mountain Hut Warden** · Henry dreams the guest book fills itself before breakfast.
