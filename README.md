@@ -12,6 +12,9 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #45 | **[Hornberg, 1564: they fired every cannon at a dust cloud and had nothing left when the duke arrived](episodes/2026-12-12-chronicles-45.md)** | ▶ video |
+| #44 | **[Haslach: half-timbered houses so close to the track you could hand out flyers from the upper deck](episodes/2026-12-11-chronicles-44.md)** | ▶ video |
+| #43 | **[In 1873 Robert Gerwig looked at a wall of granite and built a railway anyway](episodes/2026-12-10-chronicles-43.md)** | ▶ video |
 | #42 | **[At Appenweier the tracks split: left to Strasbourg, right into the Black Forest](episodes/2026-12-09-chronicles-42.md)** | ▶ video |
 | #41 | **[Seat 43 was empty for seven days](episodes/2026-12-08-chronicles-41.md)** | ▶ video |
 | #40 | **[An old leather book without a cover lies open on the seat across from Henry, a ribbon bookmark on page one](episodes/2026-12-07-chronicles-40.md)** | ▶ video |
@@ -56,6 +59,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **Henry in the Darkroom** · Henry dreams a picture appears that nobody took.
+- **Night Round at the Small Zoo** · Henry dreams every animal is asleep except the one he cannot find.
+- **The Mountain Hut Warden** · Henry dreams the guest book fills itself before breakfast.
+- **The Soapbox Derby Mechanic** · Henry dreams the fastest cart on the hill has one wheel nobody can explain.
+- **The Fog Sweeper** · Henry dreams the market square is clean, and the fog has not given up.
 - **The Kite Flyer on a Windless Day** · Henry dreams he runs until the string goes taut.
 - **The Cobbler's Last Customer** · Henry dreams a pair of shoes is waiting for its owner to grow into them.
 - **Packing Up the Smallest Circus** · Henry dreams the show is over, but one thing is still swinging.
