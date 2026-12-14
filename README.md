@@ -59,6 +59,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Funicular Attendant on the Steep Little Hill** · Two cars, one cable, and a hill that is shorter going down.
+- **The Pigeon Post Dispatcher** · Twelve pigeons, twelve little tubes, and one letter nobody can address.
+- **The Greenhouse Keeper in the Snow** · Outside it is white and silent, and inside something is ripening on schedule.
+- **The Cox of the Rowing Eight** · Eight strong rowers follow one small paw, and nobody asks where it points.
+- **The Lamplighter at the Edge of Town** · Henry lights every lamp on the road out of town, and one of them lights him back.
 - **The Chess Champion of the Park Bench** · Henry dreams his opponent moves only when he blinks.
 - **The Telescope Keeper of the Village Observatory** · Henry dreams one star keeps drifting toward the lens.
 - **The Sandcastle Architect at Low Tide** · Henry dreams the sea reads his plans before he does.
