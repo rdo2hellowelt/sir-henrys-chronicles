@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #46 | **[#46](episodes/2026-12-14-chronicles-46.md)** | ▶ video |
 | #45 | **[Hornberg, 1564: they fired every cannon at a dust cloud and had nothing left when the duke arrived](episodes/2026-12-12-chronicles-45.md)** | ▶ video |
 | #44 | **[Haslach: half-timbered houses so close to the track you could hand out flyers from the upper deck](episodes/2026-12-11-chronicles-44.md)** | ▶ video |
 | #43 | **[In 1873 Robert Gerwig looked at a wall of granite and built a railway anyway](episodes/2026-12-10-chronicles-43.md)** | ▶ video |
@@ -59,6 +60,12 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Head Waiter at the Restaurant With One Table** · Henry dreams the table is always reserved, and tonight the candle is already lit.
+- **Henry Dives the Garden Pond** · Henry dreams the pond is deeper than the garden is wide.
+- **The Last Dog on the Sled Team** · Henry dreams he runs at the back, where the rope is slack and the view is best.
+- **The Triangle Player at the Back of the Orchestra** · Henry dreams he has one note to play, and it is nowhere near the beginning.
+- **The Scarecrow at the Edge of the Wheat** · Henry dreams he stands very still, and the crows have started to take turns.
+- **A Very Slow Balloon** · Henry dreams the ground is in no hurry either.
 - **The Funicular Attendant on the Steep Little Hill** · Two cars, one cable, and a hill that is shorter going down.
 - **The Pigeon Post Dispatcher** · Twelve pigeons, twelve little tubes, and one letter nobody can address.
 - **The Greenhouse Keeper in the Snow** · Outside it is white and silent, and inside something is ripening on schedule.
@@ -94,7 +101,6 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 - **The Snowplough Before Dawn** · Henry dreams he clears a road nobody has used yet.
 - **The Goalkeeper at Dusk** · Henry dreams the game ended an hour ago.
 - **The Lost Property Office** · Henry dreams that everything lost ends up on his shelf.
-- **A Very Slow Balloon** · Henry dreams the ground is in no hurry either.
 - **Lifeguard at the Empty Pool** · Henry dreams the water is not coming back until spring.
 - **Henry Minds the Beehives** · Henry dreams the hum has changed key.
 - **The Weather Station on the Hill** · Henry dreams the needle has made up its mind.
