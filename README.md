@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #47 | **[#47](episodes/2026-12-15-chronicles-47.md)** | ▶ video |
 | #46 | **[#46](episodes/2026-12-14-chronicles-46.md)** | ▶ video |
 | #45 | **[Hornberg, 1564: they fired every cannon at a dust cloud and had nothing left when the duke arrived](episodes/2026-12-12-chronicles-45.md)** | ▶ video |
 | #44 | **[Haslach: half-timbered houses so close to the track you could hand out flyers from the upper deck](episodes/2026-12-11-chronicles-44.md)** | ▶ video |
@@ -60,6 +61,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **Henry Shoes the Carthorse** · Henry dreams the biggest customer in the village lifts one hoof and waits.
+- **The Customs Officer at the Quietest Border** · Henry dreams nothing has crossed in years, until tonight a suitcase arrives on its own.
+- **The Chalk Artist Before the Rain** · Henry dreams he draws a staircase on the pavement, and the clouds are already gathering.
+- **Henry Rides the Paternoster** · Henry dreams of the one floor every sign says you must not see.
+- **The Pinsetter at the Bowling Alley** · Henry dreams he works behind the pins, where nobody ever looks.
 - **The Head Waiter at the Restaurant With One Table** · Henry dreams the table is always reserved, and tonight the candle is already lit.
 - **Henry Dives the Garden Pond** · Henry dreams the pond is deeper than the garden is wide.
 - **The Last Dog on the Sled Team** · Henry dreams he runs at the back, where the rope is slack and the view is best.
