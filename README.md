@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #48 | **[#48](episodes/2026-12-16-chronicles-48.md)** | ▶ video |
 | #47 | **[#47](episodes/2026-12-15-chronicles-47.md)** | ▶ video |
 | #46 | **[#46](episodes/2026-12-14-chronicles-46.md)** | ▶ video |
 | #45 | **[Hornberg, 1564: they fired every cannon at a dust cloud and had nothing left when the duke arrived](episodes/2026-12-12-chronicles-45.md)** | ▶ video |
@@ -61,6 +62,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **Henry Opens a Barbershop** · Henry dreams his first customer sits very still and has a great deal of hair.
+- **Henry Weighs the Hedgehogs** · Henry dreams every guest must be weighed before winter, and one of them will not unroll.
+- **Henry on the Ski Jump** · Henry dreams he sits at the top of the jump, and the whole valley goes quiet.
+- **The Crane Driver Above the Rooftops** · Henry dreams he sits higher than the church spire, waiting for a signal from far below.
+- **The Cartographer of the Back Garden** · Henry dreams he maps every corner behind the house, and the map knows one corner more.
 - **Henry Shoes the Carthorse** · Henry dreams the biggest customer in the village lifts one hoof and waits.
 - **The Customs Officer at the Quietest Border** · Henry dreams nothing has crossed in years, until tonight a suitcase arrives on its own.
 - **The Chalk Artist Before the Rain** · Henry dreams he draws a staircase on the pavement, and the clouds are already gathering.
