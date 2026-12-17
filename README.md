@@ -62,6 +62,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Last Runner of the Village Marathon** · Henry dreams he runs the whole village marathon at his own pace, all the way to the end.
+- **The Dig Behind the Garage** · Henry dreams he leads a very careful excavation, and the find seems oddly familiar.
+- **Henry at the Potter's Wheel** · Henry dreams he sets out to make a tall vase, and the clay has other plans.
+- **The Ice Fisherman's Long Afternoon** · Henry dreams he waits all afternoon by a round hole in the ice, and something waits with him.
+- **Henry Answers the Fire Bell** · Henry dreams the bell rings once, and the whole suburb is still asleep.
 - **Henry Opens a Barbershop** · Henry dreams his first customer sits very still and has a great deal of hair.
 - **Henry Weighs the Hedgehogs** · Henry dreams every guest must be weighed before winter, and one of them will not unroll.
 - **Henry on the Ski Jump** · Henry dreams he sits at the top of the jump, and the whole valley goes quiet.
