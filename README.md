@@ -12,9 +12,9 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
-| #48 | **[#48](episodes/2026-12-16-chronicles-48.md)** | ▶ video |
-| #47 | **[#47](episodes/2026-12-15-chronicles-47.md)** | ▶ video |
-| #46 | **[#46](episodes/2026-12-14-chronicles-46.md)** | ▶ video |
+| #48 | **[St. Georgen in the Black Forest, 1907: where the Steidinger brothers started building precision turntables](episodes/2026-12-16-chronicles-48.md)** | ▶ video |
+| #47 | **[Climbing toward Triberg: 448 metres in double loops while the pine trees lean sideways outside](episodes/2026-12-15-chronicles-47.md)** | ▶ video |
+| #46 | **[Day 14 on the Black Forest line](episodes/2026-12-14-chronicles-46.md)** | ▶ video |
 | #45 | **[Hornberg, 1564: they fired every cannon at a dust cloud and had nothing left when the duke arrived](episodes/2026-12-12-chronicles-45.md)** | ▶ video |
 | #44 | **[Haslach: half-timbered houses so close to the track you could hand out flyers from the upper deck](episodes/2026-12-11-chronicles-44.md)** | ▶ video |
 | #43 | **[In 1873 Robert Gerwig looked at a wall of granite and built a railway anyway](episodes/2026-12-10-chronicles-43.md)** | ▶ video |
