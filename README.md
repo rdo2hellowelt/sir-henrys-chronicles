@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #49 | **[Villingen, home of SABA radios and living-room wooden cabinets](episodes/2026-12-17-chronicles-49.md)** | ▶ video |
 | #48 | **[St. Georgen in the Black Forest, 1907: where the Steidinger brothers started building precision turntables](episodes/2026-12-16-chronicles-48.md)** | ▶ video |
 | #47 | **[Climbing toward Triberg: 448 metres in double loops while the pine trees lean sideways outside](episodes/2026-12-15-chronicles-47.md)** | ▶ video |
 | #46 | **[Day 14 on the Black Forest line](episodes/2026-12-14-chronicles-46.md)** | ▶ video |
@@ -62,6 +63,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Back Seat of the Tandem** · Henry dreams he rides a tandem along the river path, and someone is pedalling behind him.
+- **Henry Sits for the Drawing Class** · Henry dreams he models for the evening drawing class, and twelve easels see twelve different dogs.
+- **Henry Minds the Neighbour's Cat** · Henry dreams the neighbours go away for a week and leave him in charge of their cat.
+- **Henry Drives the Steamroller** · Henry dreams he drives an old steamroller down a brand-new road, very, very slowly.
+- **Henry Hangs the Wallpaper** · Henry dreams he papers the spare room with roses, and the roses refuse to meet.
 - **The Last Runner of the Village Marathon** · Henry dreams he runs the whole village marathon at his own pace, all the way to the end.
 - **The Dig Behind the Garage** · Henry dreams he leads a very careful excavation, and the find seems oddly familiar.
 - **Henry at the Potter's Wheel** · Henry dreams he sets out to make a tall vase, and the clay has other plans.
