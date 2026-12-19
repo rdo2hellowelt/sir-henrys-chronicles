@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #50 | **[Donaueschingen, where the Danube officially begins in a walled stone spring](episodes/2026-12-18-chronicles-50.md)** | ▶ video |
 | #49 | **[Villingen, home of SABA radios and living-room wooden cabinets](episodes/2026-12-17-chronicles-49.md)** | ▶ video |
 | #48 | **[St. Georgen in the Black Forest, 1907: where the Steidinger brothers started building precision turntables](episodes/2026-12-16-chronicles-48.md)** | ▶ video |
 | #47 | **[Climbing toward Triberg: 448 metres in double loops while the pine trees lean sideways outside](episodes/2026-12-15-chronicles-47.md)** | ▶ video |
@@ -63,8 +64,13 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
-- **The Back Seat of the Tandem** · Henry dreams he rides a tandem along the river path, and someone is pedalling behind him.
+- **Henry Guards the Duck Crossing** · Henry dreams he stops the traffic at eight every morning, and today the count doesn't add up.
+- **The Little Yellow Biplane** · Henry dreams he flies a yellow biplane low over the meadows, and he has an audience he didn't expect.
+- **Henry Anchors the Tug of War** · Henry dreams he is the last one on the rope at the summer fête, and the other team is considerably bigger.
+- **The Laundrette at Closing Time** · Henry dreams he locks up the laundrette at ten, and one machine has no intention of stopping.
+- **The Projectionist of the Village Cinema** · Henry dreams he runs the projector in a cinema with forty seats, and the film runs out before the story does.
 - **Henry Sits for the Drawing Class** · Henry dreams he models for the evening drawing class, and twelve easels see twelve different dogs.
+- **The Back Seat of the Tandem** · Henry dreams he rides a tandem along the river path, and someone is pedalling behind him.
 - **Henry Minds the Neighbour's Cat** · Henry dreams the neighbours go away for a week and leave him in charge of their cat.
 - **Henry Drives the Steamroller** · Henry dreams he drives an old steamroller down a brand-new road, very, very slowly.
 - **Henry Hangs the Wallpaper** · Henry dreams he papers the spare room with roses, and the roses refuse to meet.
