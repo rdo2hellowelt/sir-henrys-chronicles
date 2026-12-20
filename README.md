@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #52 | **[Singen, at the foot of the volcanic Hohentwiel, one stop before Lake Constance](episodes/2026-12-20-chronicles-52.md)** | ▶ video |
 | #51 | **[Near Engen, the narrow Brudertal hides the Petersfels caves where Ice Age hunters once camped](episodes/2026-12-19-chronicles-51.md)** | ▶ video |
 | #50 | **[Donaueschingen, where the Danube officially begins in a walled stone spring](episodes/2026-12-18-chronicles-50.md)** | ▶ video |
 | #49 | **[Villingen, home of SABA radios and living-room wooden cabinets](episodes/2026-12-17-chronicles-49.md)** | ▶ video |
