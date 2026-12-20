@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #51 | **[Near Engen, the narrow Brudertal hides the Petersfels caves where Ice Age hunters once camped](episodes/2026-12-19-chronicles-51.md)** | ▶ video |
 | #50 | **[Donaueschingen, where the Danube officially begins in a walled stone spring](episodes/2026-12-18-chronicles-50.md)** | ▶ video |
 | #49 | **[Villingen, home of SABA radios and living-room wooden cabinets](episodes/2026-12-17-chronicles-49.md)** | ▶ video |
 | #48 | **[St. Georgen in the Black Forest, 1907: where the Steidinger brothers started building precision turntables](episodes/2026-12-16-chronicles-48.md)** | ▶ video |
@@ -64,6 +65,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Rope Maker's Long Shed** · Henry dreams he makes rope the old way, by walking backwards all afternoon.
+- **The Falconer at the Castle Ruin** · Henry dreams he wears the glove at the castle falconry show, and the bird is rather bigger than he is.
+- **Henry Drives the Mobile Library** · Henry dreams of a library on wheels and one reader he has never met.
+- **The Longest Rally in the Cellar** · Henry dreams of a table tennis match in the cellar, and his opponent never misses.
+- **Henry Makes the Thunder** · Henry dreams the storm in the second act is his job.
 - **Henry Guards the Duck Crossing** · Henry dreams he stops the traffic at eight every morning, and today the count doesn't add up.
 - **The Little Yellow Biplane** · Henry dreams he flies a yellow biplane low over the meadows, and he has an audience he didn't expect.
 - **Henry Anchors the Tug of War** · Henry dreams he is the last one on the rope at the summer fête, and the other team is considerably bigger.
