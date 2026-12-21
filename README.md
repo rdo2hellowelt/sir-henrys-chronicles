@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #53 | **[Behind the scenes at the studio: a silver tuning fork vibrates beside Sir Henry, The 7 Harmonies warm up in a semicircle, and Hans Müller raises three fingers at the console](episodes/2026-12-21-chronicles-53.md)** | ▶ video |
 | #52 | **[Singen, at the foot of the volcanic Hohentwiel, one stop before Lake Constance](episodes/2026-12-20-chronicles-52.md)** | ▶ video |
 | #51 | **[Near Engen, the narrow Brudertal hides the Petersfels caves where Ice Age hunters once camped](episodes/2026-12-19-chronicles-51.md)** | ▶ video |
 | #50 | **[Donaueschingen, where the Danube officially begins in a walled stone spring](episodes/2026-12-18-chronicles-50.md)** | ▶ video |
@@ -66,6 +67,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Tour Guide With the Small Umbrella** · Henry dreams twenty-two tourists will follow his umbrella anywhere.
+- **The Water Diviner of the Dry Meadow** · Henry dreams the whole village is waiting for his twig to twitch.
+- **The Windmill Hole at the Crazy Golf** · Henry dreams the last hole has a windmill, and he is in no hurry at all.
+- **The Milkman's Quiet Round** · Henry dreams one house on his round has a very simple order.
+- **The Mime on the Market Square** · Henry dreams he leans on a wall nobody can see, and he is not the only one who finds it.
 - **The Rope Maker's Long Shed** · Henry dreams he makes rope the old way, by walking backwards all afternoon.
 - **The Falconer at the Castle Ruin** · Henry dreams he wears the glove at the castle falconry show, and the bird is rather bigger than he is.
 - **Henry Drives the Mobile Library** · Henry dreams of a library on wheels and one reader he has never met.
