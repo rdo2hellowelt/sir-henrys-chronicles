@@ -67,6 +67,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **Henry at the Pole Vault** · Henry dreams the bar is set, the crowd is quiet, and the pole is very long.
+- **The Combine Harvester at Midnight** · Henry dreams the farmer is asleep and the wheat cannot wait.
+- **Henry in the Snow Globe** · Henry dreams he lives in a very small, very quiet town under glass.
+- **The Auctioneer at the Flea Market** · Henry dreams he holds the little wooden hammer, and the whole car park holds its breath.
+- **The Stonemason on the Cathedral Roof** · Henry dreams the cathedral has one empty corner left, and he has the chisel.
 - **The Tour Guide With the Small Umbrella** · Henry dreams twenty-two tourists will follow his umbrella anywhere.
 - **The Water Diviner of the Dry Meadow** · Henry dreams the whole village is waiting for his twig to twitch.
 - **The Windmill Hole at the Crazy Golf** · Henry dreams the last hole has a windmill, and he is in no hurry at all.
