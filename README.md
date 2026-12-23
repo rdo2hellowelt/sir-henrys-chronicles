@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #54 | **[Choir and techno meet in thick winter fog at Konstanz harbour](episodes/2026-12-22-chronicles-54.md)** | ▶ video |
 | #53 | **[Behind the scenes at the studio: a silver tuning fork vibrates beside Sir Henry, The 7 Harmonies warm up in a semicircle, and Hans Müller raises three fingers at the console](episodes/2026-12-21-chronicles-53.md)** | ▶ video |
 | #52 | **[Singen, at the foot of the volcanic Hohentwiel, one stop before Lake Constance](episodes/2026-12-20-chronicles-52.md)** | ▶ video |
 | #51 | **[Near Engen, the narrow Brudertal hides the Petersfels caves where Ice Age hunters once camped](episodes/2026-12-19-chronicles-51.md)** | ▶ video |
@@ -67,6 +68,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **Henry Tunes the Church Organ** · Henry dreams nine hundred pipes are in tune, and the very lowest one is missing.
+- **The Camel Driver at the Gravel Pit** · Henry dreams he leads five camels across the great desert behind the industrial estate.
+- **Henry Sweeps for the Curling Team** · Henry dreams he has the fastest broom in the league, which turns out to be a problem.
+- **Henry Repaints the Rainbow** · Henry dreams the rainbow over the garages is due for a fresh coat, and one tin is lighter than the rest.
+- **Henry Builds a Ship in a Bottle** · Henry dreams he spends a whole winter on three masts, and forgets to ask about the weather.
 - **Henry at the Pole Vault** · Henry dreams the bar is set, the crowd is quiet, and the pole is very long.
 - **The Combine Harvester at Midnight** · Henry dreams the farmer is asleep and the wheat cannot wait.
 - **Henry in the Snow Globe** · Henry dreams he lives in a very small, very quiet town under glass.
