@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #55 | **[Right before Petershausen, the white goat is back on the tracks](episodes/2026-12-23-chronicles-55.md)** | ▶ video |
 | #54 | **[Choir and techno meet in thick winter fog at Konstanz harbour](episodes/2026-12-22-chronicles-54.md)** | ▶ video |
 | #53 | **[Behind the scenes at the studio: a silver tuning fork vibrates beside Sir Henry, The 7 Harmonies warm up in a semicircle, and Hans Müller raises three fingers at the console](episodes/2026-12-21-chronicles-53.md)** | ▶ video |
 | #52 | **[Singen, at the foot of the volcanic Hohentwiel, one stop before Lake Constance](episodes/2026-12-20-chronicles-52.md)** | ▶ video |
@@ -68,17 +69,22 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
-- **Henry Tunes the Church Organ** · Henry dreams nine hundred pipes are in tune, and the very lowest one is missing.
-- **The Camel Driver at the Gravel Pit** · Henry dreams he leads five camels across the great desert behind the industrial estate.
-- **Henry Sweeps for the Curling Team** · Henry dreams he has the fastest broom in the league, which turns out to be a problem.
-- **Henry Repaints the Rainbow** · Henry dreams the rainbow over the garages is due for a fresh coat, and one tin is lighter than the rest.
-- **Henry Builds a Ship in a Bottle** · Henry dreams he spends a whole winter on three masts, and forgets to ask about the weather.
-- **Henry at the Pole Vault** · Henry dreams the bar is set, the crowd is quiet, and the pole is very long.
-- **The Combine Harvester at Midnight** · Henry dreams the farmer is asleep and the wheat cannot wait.
-- **Henry in the Snow Globe** · Henry dreams he lives in a very small, very quiet town under glass.
-- **The Auctioneer at the Flea Market** · Henry dreams he holds the little wooden hammer, and the whole car park holds its breath.
-- **The Stonemason on the Cathedral Roof** · Henry dreams the cathedral has one empty corner left, and he has the chisel.
+- **Henry Assists the Magician** · Henry dreams he climbs into the magician's box in one piece, and the evening takes its course.
+- **The Volcano Behind the Tennis Courts** · Henry dreams he watches over the smallest active volcano in the country, and today it smells different.
+- **Henry Knits a Scarf for the Giraffe** · Henry dreams the giraffe has a sore throat, and he may have underestimated the wool.
+- **Henry Takes the Driving Test** · Henry dreams he has not made a single mistake, and then he meets the red light on the country road.
+- **The Ferry Across the Narrowest River** · Henry dreams he runs a ferry on a river that is exactly as wide as the ferry is long.
 - **The Tour Guide With the Small Umbrella** · Henry dreams twenty-two tourists will follow his umbrella anywhere.
+- **The Stonemason on the Cathedral Roof** · Henry dreams the cathedral has one empty corner left, and he has the chisel.
+- **The Auctioneer at the Flea Market** · Henry dreams he holds the little wooden hammer, and the whole car park holds its breath.
+- **Henry in the Snow Globe** · Henry dreams he lives in a very small, very quiet town under glass.
+- **The Combine Harvester at Midnight** · Henry dreams the farmer is asleep and the wheat cannot wait.
+- **Henry at the Pole Vault** · Henry dreams the bar is set, the crowd is quiet, and the pole is very long.
+- **Henry Builds a Ship in a Bottle** · Henry dreams he spends a whole winter on three masts, and forgets to ask about the weather.
+- **Henry Repaints the Rainbow** · Henry dreams the rainbow over the garages is due for a fresh coat, and one tin is lighter than the rest.
+- **Henry Sweeps for the Curling Team** · Henry dreams he has the fastest broom in the league, which turns out to be a problem.
+- **The Camel Driver at the Gravel Pit** · Henry dreams he leads five camels across the great desert behind the industrial estate.
+- **Henry Tunes the Church Organ** · Henry dreams nine hundred pipes are in tune, and the very lowest one is missing.
 - **The Water Diviner of the Dry Meadow** · Henry dreams the whole village is waiting for his twig to twitch.
 - **The Windmill Hole at the Crazy Golf** · Henry dreams the last hole has a windmill, and he is in no hurry at all.
 - **The Milkman's Quiet Round** · Henry dreams one house on his round has a very simple order.
