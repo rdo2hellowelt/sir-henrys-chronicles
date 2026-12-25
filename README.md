@@ -69,6 +69,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Operator at the Village Telephone Exchange** · Henry dreams every call in the village goes through his paws, and tonight two of them cross.
+- **Henry Judges the Giant Pumpkins** · Henry dreams the district record is about to fall, and he wants to see the scale from very close up.
+- **The Car Wash on Saturday Morning** · Henry dreams a beige car rolls into the brushes, and he has pressed the button for the full programme.
+- **Henry Runs the Third Leg of the Relay** · Henry dreams the team is in the lead, and all he has to do is pass something on.
+- **Henry Lands on the Moon** · Henry dreams he is the first one up there, or so he was told.
 - **Henry Assists the Magician** · Henry dreams he climbs into the magician's box in one piece, and the evening takes its course.
 - **The Volcano Behind the Tennis Courts** · Henry dreams he watches over the smallest active volcano in the country, and today it smells different.
 - **Henry Knits a Scarf for the Giraffe** · Henry dreams the giraffe has a sore throat, and he may have underestimated the wool.
