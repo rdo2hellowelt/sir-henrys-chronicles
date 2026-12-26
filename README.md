@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+| #56 | **[DDH finished the beat](episodes/2026-12-24-kartoffelsalat-drop.md)** | ▶ video |
 | #55 | **[Right before Petershausen, the white goat is back on the tracks](episodes/2026-12-23-chronicles-55.md)** | ▶ video |
 | #54 | **[Choir and techno meet in thick winter fog at Konstanz harbour](episodes/2026-12-22-chronicles-54.md)** | ▶ video |
 | #53 | **[Behind the scenes at the studio: a silver tuning fork vibrates beside Sir Henry, The 7 Harmonies warm up in a semicircle, and Hans Müller raises three fingers at the console](episodes/2026-12-21-chronicles-53.md)** | ▶ video |
