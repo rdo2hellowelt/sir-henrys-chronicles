@@ -69,6 +69,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Sauna Master's Third Ladle** · Henry dreams he pours the water in the sauna, and nobody on the benches wants to be the first to leave.
+- **The Far Side of the Carousel** · Henry dreams he runs the old carousel at the fair, and he can only ever see one half of it.
+- **Henry Conducts the Frogs** · Henry dreams he can silence two hundred frogs with one paw, and has not thought any further than that.
+- **Henry Shadows the Postman** · Henry dreams he is a private detective, and his suspect visits every house in the street.
+- **Henry Rides the Rodeo** · Henry dreams he only has to stay on for eight seconds, and the gate is already open.
 - **The Operator at the Village Telephone Exchange** · Henry dreams every call in the village goes through his paws, and tonight two of them cross.
 - **Henry Judges the Giant Pumpkins** · Henry dreams the district record is about to fall, and he wants to see the scale from very close up.
 - **The Car Wash on Saturday Morning** · Henry dreams a beige car rolls into the brushes, and he has pressed the button for the full programme.
