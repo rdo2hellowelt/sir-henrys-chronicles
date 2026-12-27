@@ -12,6 +12,9 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+|  | **[Lights over the Reeds](episodes/2026-12-27-lichter-im-ried.md)** | ▶ video |
+| #58 | **[Boxing Day at the Konstanz lakeside: seven chrome thermos flasks on a bench, tinsel on the street lamps and a mirror ball over the water](episodes/2026-12-26-chronicles-58.md)** | ▶ video |
+|  | **[Who Tidied Up?](episodes/2026-12-26-wer-raeumt-hier-auf.md)** | ▶ video |
 | #56 | **[DDH finished the beat](episodes/2026-12-24-kartoffelsalat-drop.md)** | ▶ video |
 | #55 | **[Right before Petershausen, the white goat is back on the tracks](episodes/2026-12-23-chronicles-55.md)** | ▶ video |
 | #54 | **[Choir and techno meet in thick winter fog at Konstanz harbour](episodes/2026-12-22-chronicles-54.md)** | ▶ video |
@@ -70,6 +73,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **A Very Slow Balloon** · Henry dreams the ground is in no hurry either.
 - **The Sauna Master's Third Ladle** · Henry dreams he pours the water in the sauna, and nobody on the benches wants to be the first to leave.
 - **The Far Side of the Carousel** · Henry dreams he runs the old carousel at the fair, and he can only ever see one half of it.
 - **Henry Conducts the Frogs** · Henry dreams he can silence two hundred frogs with one paw, and has not thought any further than that.
@@ -135,7 +139,6 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 - **The Last Dog on the Sled Team** · Henry dreams he runs at the back, where the rope is slack and the view is best.
 - **The Triangle Player at the Back of the Orchestra** · Henry dreams he has one note to play, and it is nowhere near the beginning.
 - **The Scarecrow at the Edge of the Wheat** · Henry dreams he stands very still, and the crows have started to take turns.
-- **A Very Slow Balloon** · Henry dreams the ground is in no hurry either.
 - **The Funicular Attendant on the Steep Little Hill** · Two cars, one cable, and a hill that is shorter going down.
 - **The Pigeon Post Dispatcher** · Twelve pigeons, twelve little tubes, and one letter nobody can address.
 - **The Greenhouse Keeper in the Snow** · Outside it is white and silent, and inside something is ripening on schedule.
