@@ -24,4 +24,4 @@ This is Emmy from the Council for The Gossip of K'Town. Stay analogue. Have a go
 Ich bin Emmy from the Council für The Gossip of K'Town. Bleibt analog. Guten Start.
 
 ---
-← [Newer · Neuer](2026-12-26-chronicles-58.md) · [Older · Älter](2026-12-24-kartoffelsalat-drop.md) →
+← [Newer · Neuer](2026-12-26-chronicles-58.md) · [Older · Älter](2026-12-25-audition-in-singen.md) →

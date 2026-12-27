@@ -15,6 +15,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 |  | **[Lights over the Reeds](episodes/2026-12-27-lichter-im-ried.md)** | ▶ video |
 | #58 | **[Boxing Day at the Konstanz lakeside: seven chrome thermos flasks on a bench, tinsel on the street lamps and a mirror ball over the water](episodes/2026-12-26-chronicles-58.md)** | ▶ video |
 |  | **[Who Tidied Up?](episodes/2026-12-26-wer-raeumt-hier-auf.md)** | ▶ video |
+|  | **[Audition in Singen](episodes/2026-12-25-audition-in-singen.md)** | picture |
 | #56 | **[DDH finished the beat](episodes/2026-12-24-kartoffelsalat-drop.md)** | ▶ video |
 | #55 | **[Right before Petershausen, the white goat is back on the tracks](episodes/2026-12-23-chronicles-55.md)** | ▶ video |
 | #54 | **[Choir and techno meet in thick winter fog at Konstanz harbour](episodes/2026-12-22-chronicles-54.md)** | ▶ video |

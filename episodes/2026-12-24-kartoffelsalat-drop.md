@@ -15,4 +15,4 @@ DDH haben den Beat fertig. Nebenan hüpft der Kartoffelsalat, und bei Hans geht 
 Lied: Schlüsselkinder, „Kartoffelsalat gegen Gans“
 
 ---
-← [Newer · Neuer](2026-12-26-wer-raeumt-hier-auf.md) · [Older · Älter](2026-12-23-chronicles-55.md) →
+← [Newer · Neuer](2026-12-25-audition-in-singen.md) · [Older · Älter](2026-12-23-chronicles-55.md) →
