@@ -12,6 +12,7 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+|  | **[The Dark Forest · Night 1](episodes/2026-12-28-waldzoll.md)** | ▶ video |
 |  | **[Lights over the Reeds](episodes/2026-12-27-lichter-im-ried.md)** | ▶ video |
 | #58 | **[Boxing Day at the Konstanz lakeside: seven chrome thermos flasks on a bench, tinsel on the street lamps and a mirror ball over the water](episodes/2026-12-26-chronicles-58.md)** | ▶ video |
 |  | **[Who Tidied Up?](episodes/2026-12-26-wer-raeumt-hier-auf.md)** | ▶ video |
@@ -74,6 +75,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Poodle's Stunt Double** · Henry dreams he jumps through a closed window for a famous poodle, and there is one pane left after lunch.
+- **The Pit Crew at the Lawnmower Race** · Henry dreams he empties a grass bag in under four seconds, and by lap thirty something is missing.
+- **The Little Weather House in April** · Henry dreams he only comes out when it rains, and he has never met the lady who does the sunshine.
+- **Henry Joins the Synchronised Swimmers** · Henry dreams he fills in for number six, and the judges have started counting legs.
+- **The Crocodile's Half-Past-Ten Appointment** · Henry dreams he is the dentist, and the patient in the waiting room has all the chairs to himself.
 - **A Very Slow Balloon** · Henry dreams the ground is in no hurry either.
 - **The Sauna Master's Third Ladle** · Henry dreams he pours the water in the sauna, and nobody on the benches wants to be the first to leave.
 - **The Far Side of the Carousel** · Henry dreams he runs the old carousel at the fair, and he can only ever see one half of it.
