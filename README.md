@@ -12,6 +12,8 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+|  | **[The Dark Forest · Night 2](episodes/2026-12-29-keine-waesche.md)** | ▶ video |
+| #57 | **[You saw the boots in yesterday's Monthly](episodes/2026-12-28-chronicles-57.md)** | ▶ video |
 |  | **[The Dark Forest · Night 1](episodes/2026-12-28-waldzoll.md)** | ▶ video |
 |  | **[Lights over the Reeds](episodes/2026-12-27-lichter-im-ried.md)** | ▶ video |
 | #58 | **[Boxing Day at the Konstanz lakeside: seven chrome thermos flasks on a bench, tinsel on the street lamps and a mirror ball over the water](episodes/2026-12-26-chronicles-58.md)** | ▶ video |
@@ -75,6 +77,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **Henry Winters With the Penguins** · Henry dreams everybody gets a turn in the warm middle, and now it is his.
+- **The Interpreter at the Village Summit** · Henry dreams two villages have been arguing about a bench since 1974, and every word goes through him.
+- **The Nose at the Perfume Factory** · Henry dreams the management ordered roses, and he has followed his own nose instead.
+- **The Cement Mixer Takes a Wrong Turn** · Henry dreams he pours a brand-new driveway, and by noon it smells rather better than it should.
+- **Henry Enters the Tap Dance Contest** · Henry dreams he has twice as many tap shoes as anyone else, and the dance floor is somebody's ceiling.
 - **The Poodle's Stunt Double** · Henry dreams he jumps through a closed window for a famous poodle, and there is one pane left after lunch.
 - **The Pit Crew at the Lawnmower Race** · Henry dreams he empties a grass bag in under four seconds, and by lap thirty something is missing.
 - **The Little Weather House in April** · Henry dreams he only comes out when it rains, and he has never met the lady who does the sunshine.
