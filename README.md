@@ -12,6 +12,8 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+|  | **[The Dark Forest · Night 3](episodes/2026-12-30-was-der-stall-erzaehlt.md)** | ▶ video |
+| #59 | **[Between Christmas and Epiphany you cut neither hair nor nails](episodes/2026-12-29-chronicles-59.md)** | ▶ video |
 |  | **[The Dark Forest · Night 2](episodes/2026-12-29-keine-waesche.md)** | ▶ video |
 | #57 | **[You saw the boots in yesterday's Monthly](episodes/2026-12-28-chronicles-57.md)** | ▶ video |
 |  | **[The Dark Forest · Night 1](episodes/2026-12-28-waldzoll.md)** | ▶ video |
@@ -77,6 +79,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Ventriloquist at the Rabbit Breeders' Dinner** · Henry dreams the front row is watching his lips, and his lips are not moving at all.
+- **Henry Turns Off the Waterfall** · Henry dreams the waterfall closes at ten, and tonight somebody wasn't quite ready.
+- **The Pirate of the Boating Lake** · Henry dreams he terrorises the municipal park in a swan-shaped pedal boat, and he can only reach one pedal.
+- **Henry Puts the Holes in the Cheese** · Henry dreams the holes arrive on Mondays, in a wooden crate, and by Friday they should all be used up.
+- **Henry Steps Into the Sumo Ring** · Henry dreams he faces a hundred and seventy kilos, and the rule book has a problem with him.
 - **Henry Winters With the Penguins** · Henry dreams everybody gets a turn in the warm middle, and now it is his.
 - **The Interpreter at the Village Summit** · Henry dreams two villages have been arguing about a bench since 1974, and every word goes through him.
 - **The Nose at the Perfume Factory** · Henry dreams the management ordered roses, and he has followed his own nose instead.
