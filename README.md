@@ -215,4 +215,4 @@ Texts: [CC BY 4.0](https://github.com/rdo2hellowelt/sir-henrys-chronicles/blob/m
 
 ## 🍎🍐 Also from K'Town · Auch aus K'Town
 
-[The Gossip](https://rdo2hellowelt.github.io/the-gossip/) · [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/)
+[The Gossip](https://rdo2hellowelt.github.io/the-gossip/) · [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) · [Ruby Tuesday](https://rdo2hellowelt.github.io/ruby-tuesday/)
