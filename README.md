@@ -12,6 +12,8 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+|  | **[The Dark Forest · Night 4](episodes/2026-12-31-wueetisheer.md)** | ▶ video |
+| #60 | **[Last night Henry sat in the stable at midnight and heard what the animals say about the new year](episodes/2026-12-30-chronicles-60.md)** | ▶ video |
 |  | **[The Dark Forest · Night 3](episodes/2026-12-30-was-der-stall-erzaehlt.md)** | ▶ video |
 | #59 | **[Between Christmas and Epiphany you cut neither hair nor nails](episodes/2026-12-29-chronicles-59.md)** | ▶ video |
 |  | **[The Dark Forest · Night 2](episodes/2026-12-29-keine-waesche.md)** | ▶ video |
@@ -79,6 +81,11 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
+- **The Snowmen's Summer Quarters** · Henry dreams he looks after nineteen guests in the cold store until winter, and number eleven has packed.
+- **Henry Writes the Fortune Cookies** · Henry dreams he may write down the future on a strip of paper, and he knows precisely what he wants from it.
+- **Henry Reaches the Hide-and-Seek Final** · Henry dreams he is behind the long green curtain, and the seeker finished counting on Friday.
+- **The Gondolier of the Flooded Underpass** · Henry dreams it has rained for three days, and the quickest way to the station is now the most romantic one.
+- **Henry Works Nights at the Sundial** · Henry dreams the sundial has to be right at night as well, and somebody has to stand in for the sun.
 - **The Ventriloquist at the Rabbit Breeders' Dinner** · Henry dreams the front row is watching his lips, and his lips are not moving at all.
 - **Henry Turns Off the Waterfall** · Henry dreams the waterfall closes at ten, and tonight somebody wasn't quite ready.
 - **The Pirate of the Boating Lake** · Henry dreams he terrorises the municipal park in a swan-shaped pedal boat, and he can only reach one pedal.
