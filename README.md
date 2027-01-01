@@ -12,6 +12,8 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+|  | **[New Year's Day · Nothing Happens](episodes/2027-01-01-nichts-passiert.md)** | ▶ video |
+| #61 | **[New Year's Eve in the dining car](episodes/2026-12-31-chronicles-61.md)** | ▶ video |
 |  | **[The Dark Forest · Night 4](episodes/2026-12-31-wueetisheer.md)** | ▶ video |
 | #60 | **[Last night Henry sat in the stable at midnight and heard what the animals say about the new year](episodes/2026-12-30-chronicles-60.md)** | ▶ video |
 |  | **[The Dark Forest · Night 3](episodes/2026-12-30-was-der-stall-erzaehlt.md)** | ▶ video |
@@ -81,11 +83,21 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 ## 🔜 Coming up · Demnächst
 
-- **The Snowmen's Summer Quarters** · Henry dreams he looks after nineteen guests in the cold store until winter, and number eleven has packed.
-- **Henry Writes the Fortune Cookies** · Henry dreams he may write down the future on a strip of paper, and he knows precisely what he wants from it.
-- **Henry Reaches the Hide-and-Seek Final** · Henry dreams he is behind the long green curtain, and the seeker finished counting on Friday.
 - **The Gondolier of the Flooded Underpass** · Henry dreams it has rained for three days, and the quickest way to the station is now the most romantic one.
+- **Henry Builds a Ship in a Bottle** · Henry dreams he spends a whole winter on three masts, and forgets to ask about the weather.
+- **The Camel Driver at the Gravel Pit** · Henry dreams he leads five camels across the great desert behind the industrial estate.
+- **Henry in the Snow Globe** · Henry dreams he lives in a very small, very quiet town under glass.
+- **Henry Tunes the Church Organ** · Henry dreams nine hundred pipes are in tune, and the very lowest one is missing.
+- **Henry Writes the Fortune Cookies** · Henry dreams he may write down the future on a strip of paper, and he knows precisely what he wants from it.
+- **The Tour Guide With the Small Umbrella** · Henry dreams twenty-two tourists will follow his umbrella anywhere.
+- **The Snowmen's Summer Quarters** · Henry dreams he looks after nineteen guests in the cold store until winter, and number eleven has packed.
+- **Henry Reaches the Hide-and-Seek Final** · Henry dreams he is behind the long green curtain, and the seeker finished counting on Friday.
+- **The Back Seat of the Tandem** · Henry dreams he rides a tandem along the river path, and someone is pedalling behind him.
+- **Henry Repaints the Rainbow** · Henry dreams the rainbow over the garages is due for a fresh coat, and one tin is lighter than the rest.
+- **Henry Sits for the Drawing Class** · Henry dreams he models for the evening drawing class, and twelve easels see twelve different dogs.
+- **Henry at the Pole Vault** · Henry dreams the bar is set, the crowd is quiet, and the pole is very long.
 - **Henry Works Nights at the Sundial** · Henry dreams the sundial has to be right at night as well, and somebody has to stand in for the sun.
+- **The Stonemason on the Cathedral Roof** · Henry dreams the cathedral has one empty corner left, and he has the chisel.
 - **The Ventriloquist at the Rabbit Breeders' Dinner** · Henry dreams the front row is watching his lips, and his lips are not moving at all.
 - **Henry Turns Off the Waterfall** · Henry dreams the waterfall closes at ten, and tonight somebody wasn't quite ready.
 - **The Pirate of the Boating Lake** · Henry dreams he terrorises the municipal park in a swan-shaped pedal boat, and he can only reach one pedal.
@@ -101,7 +113,6 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 - **The Little Weather House in April** · Henry dreams he only comes out when it rains, and he has never met the lady who does the sunshine.
 - **Henry Joins the Synchronised Swimmers** · Henry dreams he fills in for number six, and the judges have started counting legs.
 - **The Crocodile's Half-Past-Ten Appointment** · Henry dreams he is the dentist, and the patient in the waiting room has all the chairs to himself.
-- **A Very Slow Balloon** · Henry dreams the ground is in no hurry either.
 - **The Sauna Master's Third Ladle** · Henry dreams he pours the water in the sauna, and nobody on the benches wants to be the first to leave.
 - **The Far Side of the Carousel** · Henry dreams he runs the old carousel at the fair, and he can only ever see one half of it.
 - **Henry Conducts the Frogs** · Henry dreams he can silence two hundred frogs with one paw, and has not thought any further than that.
@@ -117,17 +128,9 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 - **Henry Knits a Scarf for the Giraffe** · Henry dreams the giraffe has a sore throat, and he may have underestimated the wool.
 - **Henry Takes the Driving Test** · Henry dreams he has not made a single mistake, and then he meets the red light on the country road.
 - **The Ferry Across the Narrowest River** · Henry dreams he runs a ferry on a river that is exactly as wide as the ferry is long.
-- **The Tour Guide With the Small Umbrella** · Henry dreams twenty-two tourists will follow his umbrella anywhere.
-- **The Stonemason on the Cathedral Roof** · Henry dreams the cathedral has one empty corner left, and he has the chisel.
 - **The Auctioneer at the Flea Market** · Henry dreams he holds the little wooden hammer, and the whole car park holds its breath.
-- **Henry in the Snow Globe** · Henry dreams he lives in a very small, very quiet town under glass.
 - **The Combine Harvester at Midnight** · Henry dreams the farmer is asleep and the wheat cannot wait.
-- **Henry at the Pole Vault** · Henry dreams the bar is set, the crowd is quiet, and the pole is very long.
-- **Henry Builds a Ship in a Bottle** · Henry dreams he spends a whole winter on three masts, and forgets to ask about the weather.
-- **Henry Repaints the Rainbow** · Henry dreams the rainbow over the garages is due for a fresh coat, and one tin is lighter than the rest.
 - **Henry Sweeps for the Curling Team** · Henry dreams he has the fastest broom in the league, which turns out to be a problem.
-- **The Camel Driver at the Gravel Pit** · Henry dreams he leads five camels across the great desert behind the industrial estate.
-- **Henry Tunes the Church Organ** · Henry dreams nine hundred pipes are in tune, and the very lowest one is missing.
 - **The Water Diviner of the Dry Meadow** · Henry dreams the whole village is waiting for his twig to twitch.
 - **The Windmill Hole at the Crazy Golf** · Henry dreams the last hole has a windmill, and he is in no hurry at all.
 - **The Milkman's Quiet Round** · Henry dreams one house on his round has a very simple order.
@@ -142,8 +145,6 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 - **Henry Anchors the Tug of War** · Henry dreams he is the last one on the rope at the summer fête, and the other team is considerably bigger.
 - **The Laundrette at Closing Time** · Henry dreams he locks up the laundrette at ten, and one machine has no intention of stopping.
 - **The Projectionist of the Village Cinema** · Henry dreams he runs the projector in a cinema with forty seats, and the film runs out before the story does.
-- **Henry Sits for the Drawing Class** · Henry dreams he models for the evening drawing class, and twelve easels see twelve different dogs.
-- **The Back Seat of the Tandem** · Henry dreams he rides a tandem along the river path, and someone is pedalling behind him.
 - **Henry Minds the Neighbour's Cat** · Henry dreams the neighbours go away for a week and leave him in charge of their cat.
 - **Henry Drives the Steamroller** · Henry dreams he drives an old steamroller down a brand-new road, very, very slowly.
 - **Henry Hangs the Wallpaper** · Henry dreams he papers the spare room with roses, and the roses refuse to meet.
