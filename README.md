@@ -12,6 +12,8 @@ A pug on the road, and everybody in K'Town has seen him. A new episode Monday to
 
 | | Episode | |
 | :-- | :-- | :-- |
+|  | **[The Dark Forest · Night 5](episodes/2027-01-02-bechteln.md)** | ▶ video |
+| #62 | **[New Year's Day, half past three](episodes/2027-01-01-chronicles-62.md)** | ▶ video |
 |  | **[New Year's Day · Nothing Happens](episodes/2027-01-01-nichts-passiert.md)** | ▶ video |
 | #61 | **[New Year's Eve in the dining car](episodes/2026-12-31-chronicles-61.md)** | ▶ video |
 |  | **[The Dark Forest · Night 4](episodes/2026-12-31-wueetisheer.md)** | ▶ video |
